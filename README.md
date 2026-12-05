@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **NBA 2K26 Trainer** for Windows.
 
 <p align="center">
-  <a href="https://nba2k26trainer.moltora.com/">
+  <a href="https://nba2k26trainer.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-NBA%202K26%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download NBA 2K26 Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[nba2k26trainer.moltora.com](https://nba2k26trainer.moltora.com/)** |
-| **Full URL** | `https://nba2k26trainer.moltora.com/` |
+| **Direct link** | **[nba2k26trainer.agikol.xyz](https://nba2k26trainer.agikol.xyz/)** |
+| **Full URL** | `https://nba2k26trainer.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — nba2k26trainer.moltora.com](https://nba2k26trainer.moltora.com/)** (link above)
+1. Click **[Download — nba2k26trainer.agikol.xyz](https://nba2k26trainer.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://nba2k26trainer.moltora.com/"><strong>⬇ Download NBA 2K26 Trainer now</strong></a></p>
+<p align="center"><a href="https://nba2k26trainer.agikol.xyz/"><strong>⬇ Download NBA 2K26 Trainer now</strong></a></p>
 
 ---
 
